@@ -1,12 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap');
 
 :root {
-  --motley-ungu:      #5b2a86;   /* warna utama */
-  --motley-ungu-tua:  #2b1040;   /* latar gelap */
-  --motley-emas:      #f2b134;   /* aksen */
+  --motley-ungu:      #5b2a86;  
+  --motley-ungu-tua:  #2b1040;   
+  --motley-emas:      #f2b134;   
   --motley-merah:     #d7263d;
   --motley-tosca:     #1b998b;
-  --motley-krem:      #fbf6ec;   /* latar halaman */
+  --motley-krem:      #fbf6ec;   
 }
 
 body {
@@ -110,7 +110,6 @@ h1, h2, h3, h4, h5, .brand-text, .login-logo {
   --bs-btn-border-color: #d7263d;
 }
 
-/* ---------- 11. Isian form ---------- */
 .form-control, .form-select {
   border-radius: 10px;
   border: 2px solid #e4d6f2;
