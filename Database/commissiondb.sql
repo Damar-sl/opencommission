@@ -50,3 +50,5 @@ FROM (
   SELECT 'Full Body', 'Gambar seluruh badan karakter', 150000, 10, 3
 ) x
 WHERE NOT EXISTS (SELECT 1 FROM `jenis_commission`);
+ALTER TABLE pesanan ADD COLUMN teknik ENUM('tradisional', 'digital') NOT NULL DEFAULT 'digital' AFTER kontak;
+ALTER TABLE pesanan ADD COLUMN alamat VARCHAR(255) DEFAULT NULL AFTER teknik;
