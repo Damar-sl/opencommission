@@ -4,8 +4,8 @@ class Database
     private $db = "";
     private $servername = "localhost";
     private $username = "root";
-    private $password = "";            // Laragon: kosong. Di hosting: isi sesuai panel hosting
-    private $dbname = "commissiondb";   // di hosting biasanya berawalan nama akun
+    private $password = "";           
+    private $dbname = "commissiondb";   
     private $port="3306";
 
     public function __construct()
